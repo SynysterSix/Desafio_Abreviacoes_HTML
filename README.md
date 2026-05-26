@@ -7,7 +7,6 @@ Este é um projeto pessoal desenvolvido como um desafio prático de Front-End pa
 
 ## 🛠️ Tecnologias Utilizadas
 - HTML5 Semântico
-- CSS3 (Flexbox, Grid, Variáveis e Efeitos de Transição)
 
 ## 🌐 Link do Projeto
-Você pode assistir aos vídeos rodando direto no navegador através do link: 
+Você pode assistir aos vídeos rodando direto no navegador através do link: https://synystersix.github.io/Desafio_Abreviacoes_HTML/
